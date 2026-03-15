@@ -1,0 +1,39 @@
+h1 {
+  font-size: 120px;
+}
+
+.subheading {
+  font-size: 80px;
+  font-weight: bold;
+  background: 
+    radial-gradient(ellipse at center, #3e2723 40%, #5d4037 70%, #3e2723 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.bean {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  float: right;
+  margin-left: 10px;
+
+
+}
+h3 { 
+  font-family: sans-serif;
+}
+
+h1 { 
+  font-family: sans-serif;
+}
+
+h4 { 
+  font-family: sans-serif;
+}
+
+h2 { 
+  font-family: sans-serif;
+}
